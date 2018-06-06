@@ -20,7 +20,14 @@ Every pkg is different, in "WebSearch" case you can search it from the global sc
     * usally inside a pkg you can only search its database.
 
 
-
+Keys:
+  * Alt+space / Ctrl+space - toggle Typie _(show & hide)_
+  * Tab - jump into selected package scope
+  * Enter - jump into selected package / activate selected item 
+  * Backspace - gets to outer package / gets to global scope
+  * Delete - removing selected item _(depends on package)_
+  * Up/Down - change selection
+  * Right - change action _(only works when there is multi action available)_
 
 
 
